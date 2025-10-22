@@ -1,0 +1,25 @@
+*{
+    border: 0px;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+:root{
+    /*Colors  */
+    --color-primary-blue10:#1090CB1a;
+    --color-primary-blue:#1090CB;
+    --color-neutral-black:#000000;
+    --color-secondary-white:#FFFFFF;
+    --color-neutral-gray:#5C5C5C;
+    --color-secondary-white-2:#F4F4F4;
+
+    /* Fonts */
+    --font-h1:35px;
+    --font-h2:30px;
+    --font-h3:25px;
+    --font-h4:18px;
+    --font-title:"Oswald", sans-serif;
+    --font-body:16px;
+    --font-body2:14px;
+}
