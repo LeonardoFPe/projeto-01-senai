@@ -21,10 +21,21 @@ header{
 .nav-header a{
     text-decoration: none;
     color:  var(--color-neutral-black);
+    transition: 0.5s;
+}
+
+.nav-header a:hover{
+    color: #3f3f3f;
 }
 
 .active-home{
     color: var(--color-primary-blue) !important;
+    transition: 0.5s;
+}
+
+.active-home:hover{
+    color: #0574ab;
+
 }
 
 .active-contact{
@@ -33,6 +44,11 @@ header{
     color: var(--color-secondary-white) !important;
     padding: 8px 24px;
     border-radius: 6px;
+    transition: 0.5s;
+}
+
+.active-contact:hover{
+    background-color: #0574ab;
 }
 
 main{
@@ -77,6 +93,12 @@ main{
     background-color: var(--color-primary-blue);
     padding: 8px 55px;
     border-radius: 10px;
+    transition: 0.5s;
+}
+
+.btn-main-contact:hover{
+    background-color: #0574ab;
+
 }
 
 .btn-main-view{
@@ -86,6 +108,12 @@ main{
     text-decoration: none;
     color: var(--color-primary-blue);
     border-radius: 10px;
+    transition: 0.5s;
+}
+
+.btn-main-view:hover{
+    background-color: #f4f4f5;
+
 }
 
 .section-services{
@@ -234,7 +262,7 @@ main{
     gap: 35px;
     background-color: var(--color-secondary-white-2);
     width: 572px;
-    padding: 80px 20px;
+    padding: 60px 20px;
     border-radius: 20px;
 }
 
@@ -255,6 +283,11 @@ main{
     border-radius: 10px;
     text-decoration: none;
     color: var(--color-secondary-white);
+    transition: 0.5s;
+}
+
+.btn-view-card:hover{
+    background-color: #0574ab;
 }
 
 .card-content-secondary{
@@ -288,6 +321,11 @@ main{
     border-radius: 10px;
     text-decoration: none;
     color: var(--color-primary-blue);
+    transition: 0.5s;
+}
+
+.btn-card-secondary:hover{
+    background-color: #dedee3;
 }
 
 .section-company{
@@ -336,14 +374,8 @@ main{
 
 .content-form input{
     display: flex;
-    justify-content: flex-start;
     border-radius: 10px;
     padding: 15px 150px;
-}
-
-input::placeholder{
-    display: flex;
-    justify-content: start;
 }
 
 .content-form a{
@@ -353,6 +385,11 @@ input::placeholder{
     padding: 15px;
     border-radius: 10px;
     font-size: var(--font-body);
+    transition: 0.5s;
+}
+
+.content-form a:hover{
+    background-color: #2f2f2f;
 }
 
 footer{
@@ -398,6 +435,11 @@ footer{
     text-decoration: none;
     color: var(--color-neutral-gray);
     font-size: var(--font-body2);
+    transition: 0.5s;
+}
+
+.about-footer a:hover{
+    color: #141414;
 }
 
 .contact-footer{
@@ -413,4 +455,8 @@ footer{
 .contact-footer p{
     color: var(--color-neutral-gray);
     font-size: var(--color-neutral-gray);
+}
+
+.icons-sociais-footer img:hover{
+    transform: scale(1.3);
 }
